@@ -1,0 +1,3 @@
+
+#ignore all turtlerace.py file
+*.py
